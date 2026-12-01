@@ -2946,7 +2946,7 @@
     "title": "Establish electricity use tax for data centers",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-11-13T14:42:52+00:00",
+    "date": "2026-11-29T18:42:29+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC1419"
   },
   {
@@ -3426,7 +3426,7 @@
     "title": "Establishes \"Data Center Standards Task Force\" in DCA.",
     "body": "Senate",
     "status": "Bill",
-    "date": "",
+    "date": "2026-11-30T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4990"
   },
   {
@@ -3436,7 +3436,7 @@
     "title": "Directs Division of Local Planning Services in DCA to develop and publish Data Center Planning and Community Engagement Toolkit.",
     "body": "Senate",
     "status": "Bill",
-    "date": "",
+    "date": "2026-11-30T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4991"
   },
   {
@@ -3598,5 +3598,15 @@
     "status": "Bill",
     "date": "2026-03-25T04:00:00+00:00",
     "sourceUrl": "https://www.legislature.ohio.gov/legislation/136/hb784"
+  },
+  {
+    "id": "state-ocd-bill/8be3094a-fcd0-4b3c-864d-900c7ca58571",
+    "level": "state",
+    "state": "Tennessee",
+    "title": "Zoning - As introduced, enacts the \"Protect Agriculture Over A.I. Act\"; prohibits governmental entities from exercising their zoning or permitting authority to authorize the construction, operation, or expansion of a data center onto federally designated farmland. - Amends TCA Title 4; Title 5; Title 6; Title 7; Title 13 and Title 68.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-11-30",
+    "sourceUrl": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0024&ga=115"
   }
 ]
