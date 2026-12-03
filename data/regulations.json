@@ -3616,7 +3616,7 @@
     "title": "DATA CENTER MORATORIUM ACT",
     "body": "House",
     "status": "Bill",
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "sourceUrl": "https://ilga.gov/Legislation/BillStatus?DocNum=5844&GAID=18&DocTypeID=HB&LegId=169293&SessionID=114"
   },
   {
@@ -3648,5 +3648,125 @@
     "status": "Bill",
     "date": "2026-12-01",
     "sourceUrl": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=HB0027&ga=115"
+  },
+  {
+    "id": "state-ocd-bill/87b44366-04a6-4a18-a54f-5c69d6cbdce3",
+    "level": "state",
+    "state": "Illinois",
+    "title": "DATA CENTER MORATORIUM ACT",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-02",
+    "sourceUrl": "https://ilga.gov/Legislation/BillStatus?DocNum=4247&GAID=18&DocTypeID=SB&LegId=169298&SessionID=114"
+  },
+  {
+    "id": "state-ocd-bill/0044e63b-75af-4e6b-a6a6-9d957780fb71",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-02T21:01:39+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2421"
+  },
+  {
+    "id": "state-ocd-bill/a30b88cd-f5ae-40ef-8d94-434e94cfc75b",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Modifies a provision relating to sales tax exemptions for certain data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=40"
+  },
+  {
+    "id": "state-ocd-bill/e85c8bca-eb5a-4ec4-bbbf-a8bd014f148a",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Modifies a provision relating to sales tax exemptions for certain data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=116"
+  },
+  {
+    "id": "state-ocd-bill/05ef8fbc-f2ed-49da-82dd-85af9ed05508",
+    "level": "state",
+    "state": "Arkansas",
+    "title": "TO CREATE THE DATA CENTERS PAY THEIR WAY ACT; TO REQUIRE COMPUTATIONAL LOAD OWNERS AND OPERATORS TO PAY THE COST OF PROVIDING SERVICE TO A DATA CENTER FACILITY; AND TO PROHIBIT A UTILITY FROM PASSING ON THE COSTS OF A DATA CENTER.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-02T21:56:41+00:00",
+    "sourceUrl": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB11&ddBienniumSession=2027%2F2027R"
+  },
+  {
+    "id": "state-ocd-bill/c6c1fffd-7650-424a-9c5c-d24e7a7aabf8",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Creates provisions relating to data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=589"
+  },
+  {
+    "id": "state-ocd-bill/05ca5f3d-ce8a-478c-87ec-0d0ee7d3ceb5",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Creates provisions relating to large load data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=582"
+  },
+  {
+    "id": "state-ocd-bill/4ddcf2aa-8f93-4676-86b9-3ab10d7b3399",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Enacts a moratorium on the construction of data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=464"
+  },
+  {
+    "id": "state-ocd-bill/796301d9-5ed2-465b-baf7-d575b0e4fa8a",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Creates provisions relating to tax incentives for data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=588"
+  },
+  {
+    "id": "state-ocd-bill/e3625d91-5de3-4769-a32b-38f83a28cb8b",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Creates provisions relating to data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=590"
+  },
+  {
+    "id": "state-ocd-bill/eb0ddc62-933e-4f1d-bcdb-84f10fb3abd6",
+    "level": "state",
+    "state": "Missouri",
+    "title": "Creates provisions relating to data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-01T06:00:00+00:00",
+    "sourceUrl": "https://www.senate.mo.gov/BillTracking/Bills/BillInformation?year=2027&billid=574"
+  },
+  {
+    "id": "state-ocd-bill/58971d57-f85d-422e-80c9-9a08c8521322",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise clean energy laws related to data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-02T18:36:01+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2390"
   }
 ]
