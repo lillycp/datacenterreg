@@ -87,7 +87,7 @@
     "body": "Senate",
     "status": "Resolution",
     "date": "2026-05-12",
-    "sourceUrl": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SR&billnumber=90&year=2026"
+    "sourceUrl": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SR&billnumber=90&year=2026"
   },
   {
     "id": "state-ocd-bill/3b4aa409-f39f-491e-8870-8003a6edf27e",
@@ -97,7 +97,7 @@
     "body": "Senate",
     "status": "Concurrent resolution",
     "date": "2026-04-10",
-    "sourceUrl": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SCR&billnumber=95&year=2026"
+    "sourceUrl": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=SCR&billnumber=95&year=2026"
   },
   {
     "id": "state-ocd-bill/b1f7826a-2e6f-40a1-8d70-1bc685c121de",
@@ -107,7 +107,7 @@
     "body": "House",
     "status": "Resolution",
     "date": "2026-04-09",
-    "sourceUrl": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HR&billnumber=196&year=2026"
+    "sourceUrl": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HR&billnumber=196&year=2026"
   },
   {
     "id": "state-ocd-bill/10bcbd19-79a7-436b-9265-57876adab8dd",
@@ -117,7 +117,7 @@
     "body": "House",
     "status": "Concurrent resolution",
     "date": "2026-04-27",
-    "sourceUrl": "https://capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HCR&billnumber=206&year=2026"
+    "sourceUrl": "https://capitol.hawaii.gov/session/archives/measure_indiv_Archives.aspx?billtype=HCR&billnumber=206&year=2026"
   },
   {
     "id": "state-ocd-bill/7eda2f35-8551-427e-9bf5-ce901430fc63",
@@ -1213,7 +1213,7 @@
     "id": "state-ocd-bill/f884e47d-3b1b-4c63-89a4-fecfa6214e11",
     "level": "state",
     "state": "New Jersey",
-    "title": "Requires data centers to submit water supply emergency contingency plan to DEP and municipalities.",
+    "title": "Requires large-scale data centers to submit water supply emergency contingency plan to DEP and municipalities.*",
     "body": "Assembly",
     "status": "Bill",
     "date": "2026-12-03T05:00:00+00:00",
@@ -3186,7 +3186,7 @@
     "title": "Establishes emissions limits for certain electric power generators used by data centers.",
     "body": "Assembly",
     "status": "Bill",
-    "date": "",
+    "date": "2026-12-03T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5845"
   },
   {
@@ -3883,7 +3883,7 @@
     "id": "state-ocd-bill/cb1541e1-236c-4bde-b78d-b133626902f2",
     "level": "state",
     "state": "Michigan",
-    "title": "Businesses: other; data center accountability and citizen protections act; enact.",
+    "title": "Businesses: other; data center accountability and citizen protections act; enact. Creates new act.",
     "body": "House",
     "status": "Bill",
     "date": "2026-12-15",
@@ -3928,5 +3928,45 @@
     "status": "Bill",
     "date": "2026-12-03T20:59:53+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2519"
+  },
+  {
+    "id": "state-ocd-bill/5ce6fa08-73b4-419b-bddd-0130222abe8f",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-05T12:42:15+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2797"
+  },
+  {
+    "id": "state-ocd-bill/e878b179-6721-4c9c-a0bb-a65f875029a1",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-05T12:42:29+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2798"
+  },
+  {
+    "id": "state-ocd-bill/4d0acb44-f985-4333-90cc-b942f4b01555",
+    "level": "state",
+    "state": "Montana",
+    "title": "Revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-05T12:23:48+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2769"
+  },
+  {
+    "id": "state-ocd-bill/06ad2909-f777-4990-a80b-800033ca16b5",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-05T12:42:00+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2796"
   }
 ]
