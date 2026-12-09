@@ -3978,5 +3978,35 @@
     "status": "Bill",
     "date": "2026-12-07T03:22:55+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC2988"
+  },
+  {
+    "id": "state-ocd-bill/50853bd5-2950-4316-8991-54e099cb1885",
+    "level": "state",
+    "state": "New Jersey",
+    "title": "Establishes the Artificial Intelligence Data Center Impact Study Commission in DCA.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "",
+    "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5078"
+  },
+  {
+    "id": "state-ocd-bill/2abe7ca3-63dd-4475-9217-ee5ae21395f0",
+    "level": "state",
+    "state": "California",
+    "title": "Data centers: moratorium.",
+    "body": "Assembly",
+    "status": "Bill",
+    "date": "2026-12-07",
+    "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB12"
+  },
+  {
+    "id": "state-ocd-bill/0b919483-a389-4f6f-a7f1-e10b3179633e",
+    "level": "state",
+    "state": "California",
+    "title": "Data centers.",
+    "body": "Assembly",
+    "status": "Bill",
+    "date": "2026-12-07",
+    "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB43"
   }
 ]
