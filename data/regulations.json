@@ -2696,7 +2696,7 @@
     "title": "Generally revise data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-10-29T21:07:53+00:00",
+    "date": "2026-12-09T22:42:52+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0872"
   },
   {
@@ -3996,7 +3996,7 @@
     "title": "Data centers: moratorium.",
     "body": "Assembly",
     "status": "Bill",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB12"
   },
   {
@@ -4006,7 +4006,17 @@
     "title": "Data centers.",
     "body": "Assembly",
     "status": "Bill",
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB43"
+  },
+  {
+    "id": "state-ocd-bill/89d6968e-ab77-4364-ac65-4e6ead18eae0",
+    "level": "state",
+    "state": "Washington",
+    "title": "Expiring tax exemptions for data centers.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-07",
+    "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=5010&Year=2027&Initiative=false"
   }
 ]
