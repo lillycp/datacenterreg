@@ -746,7 +746,7 @@
     "title": "Data centers; taxes on banks that are tenants of a center.",
     "body": "Senate",
     "status": "Bill",
-    "date": "2026-07-21",
+    "date": "2026-11-17",
     "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB93"
   },
   {
@@ -796,7 +796,7 @@
     "title": "Data centers; policy of the Commonwealth.",
     "body": "House",
     "status": "Bill",
-    "date": "2026-07-21",
+    "date": "2026-11-17",
     "sourceUrl": "https://lis.virginia.gov/bill-details/20271/HB591"
   },
   {
@@ -2866,7 +2866,7 @@
     "title": "Generally revise data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-11-06T13:41:59+00:00",
+    "date": "2026-12-10T14:36:12+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0971"
   },
   {
@@ -3986,7 +3986,7 @@
     "title": "Establishes the Artificial Intelligence Data Center Impact Study Commission in DCA.",
     "body": "Senate",
     "status": "Bill",
-    "date": "",
+    "date": "2026-12-10T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5078"
   },
   {
@@ -4018,5 +4018,15 @@
     "status": "Bill",
     "date": "2026-12-07",
     "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=5010&Year=2027&Initiative=false"
+  },
+  {
+    "id": "federal-119-s-5889",
+    "level": "federal",
+    "state": "Federal",
+    "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
+    "body": "U.S. Senate",
+    "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+    "date": "2026-12-09",
+    "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5889"
   }
 ]
