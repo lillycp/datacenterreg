@@ -716,7 +716,7 @@
     "title": "Data centers; rainwater harvesting systems.",
     "body": "Senate",
     "status": "Bill",
-    "date": "2026-07-21",
+    "date": "2026-11-17",
     "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB521"
   },
   {
@@ -756,7 +756,7 @@
     "title": "Electric utilities; cost recovery, costs substantially related to serving data center customers.",
     "body": "Senate",
     "status": "Bill",
-    "date": "2026-07-21",
+    "date": "2026-11-17",
     "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB466"
   },
   {
@@ -806,7 +806,7 @@
     "title": "Virginia's Great Outdoors Act; established, creates data center land conservation tax.",
     "body": "Senate",
     "status": "Bill",
-    "date": "2026-07-21",
+    "date": "2026-11-17",
     "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB393"
   },
   {
@@ -4028,5 +4028,25 @@
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "date": "2026-12-09",
     "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5889"
+  },
+  {
+    "id": "state-ocd-bill/95db5101-cf2b-4ca0-b727-e2f1be682003",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-11T14:52:50+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3103"
+  },
+  {
+    "id": "state-ocd-bill/5d83bc7d-467b-4a55-acc6-604c3d430686",
+    "level": "state",
+    "state": "New Jersey",
+    "title": "Requires certain warehouses and large load data centers to be constructed to include solar panels with battery storage and certain other technologies.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "",
+    "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5093"
   }
 ]
