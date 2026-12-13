@@ -4048,5 +4048,25 @@
     "status": "Bill",
     "date": "",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5093"
+  },
+  {
+    "id": "state-ocd-bill/5a0fba17-1026-4460-8f7a-b6794be509dd",
+    "level": "state",
+    "state": "Montana",
+    "title": "Revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-12T15:08:29+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3281"
+  },
+  {
+    "id": "state-ocd-bill/6a34da42-efa6-44d9-bea3-9c385e138d9e",
+    "level": "state",
+    "state": "Montana",
+    "title": "Revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-12T15:08:18+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3280"
   }
 ]
