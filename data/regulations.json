@@ -4068,5 +4068,75 @@
     "status": "Bill",
     "date": "2026-12-12T15:08:18+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3280"
+  },
+  {
+    "id": "state-ocd-bill/dd437aa7-8cd5-49b9-bc19-2fca4f218efe",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T16:28:28+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3751"
+  },
+  {
+    "id": "state-ocd-bill/aa32060c-cb5d-41b2-930e-199ca11de23d",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revised laws to establish a data center moratorium",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T17:30:24+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3859"
+  },
+  {
+    "id": "state-ocd-bill/ee1dd462-6f60-444d-af62-76138c710620",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T14:14:36+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3594"
+  },
+  {
+    "id": "state-ocd-bill/462fff8f-68d3-4171-9b7b-8fcbd28b70c8",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise laws regarding data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T14:29:09+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3629"
+  },
+  {
+    "id": "state-ocd-bill/f9947587-9934-4292-a928-0f6b139fd7be",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise laws regarding data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T14:22:45+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3606"
+  },
+  {
+    "id": "state-ocd-bill/0c1933db-2e66-4f99-a0e0-c9668270955c",
+    "level": "state",
+    "state": "Montana",
+    "title": "Establish the data center community benefit and ratepayer protection act",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T16:40:24+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3773"
+  },
+  {
+    "id": "state-ocd-bill/efe731c0-35a2-4f1e-9284-f175cf6c2814",
+    "level": "state",
+    "state": "Montana",
+    "title": "An act creating legislative referendum relating to data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-13T14:34:24+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3640"
   }
 ]
