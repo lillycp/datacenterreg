@@ -1903,7 +1903,7 @@
     "id": "state-ocd-bill/495a4c6f-8546-4d74-95e4-f82baf48a613",
     "level": "state",
     "state": "Montana",
-    "title": "Generally revise data center taxation",
+    "title": "Generally revise large-scale data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
     "date": "2026-09-08T16:52:43+00:00",
@@ -2886,7 +2886,7 @@
     "title": "Revise laws related to data center transparency",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-11-07T16:19:20+00:00",
+    "date": "2026-12-14T23:47:09+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC1181"
   },
   {
@@ -2946,7 +2946,7 @@
     "title": "Establish electricity use tax for data centers",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-11-29T18:42:29+00:00",
+    "date": "2026-12-14T17:55:27+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC1419"
   },
   {
@@ -4046,7 +4046,7 @@
     "title": "Requires certain warehouses and large load data centers to be constructed to include solar panels with battery storage and certain other technologies.",
     "body": "Senate",
     "status": "Bill",
-    "date": "",
+    "date": "2026-12-14T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5093"
   },
   {
@@ -4138,5 +4138,105 @@
     "status": "Bill",
     "date": "2026-12-13T14:34:24+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC3640"
+  },
+  {
+    "id": "state-ocd-bill/213aaca3-0491-49d9-b859-8cc5d41324e8",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center revenue",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T20:54:29+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4403"
+  },
+  {
+    "id": "state-ocd-bill/03607952-107b-489b-8c13-ddae3c6d0380",
+    "level": "state",
+    "state": "Montana",
+    "title": "Revise laws related to data centers and energy use",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T23:04:34+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4451"
+  },
+  {
+    "id": "state-ocd-bill/064dba03-add6-4f97-8130-4c3fa52c2a27",
+    "level": "state",
+    "state": "Montana",
+    "title": "Create separate class of utility user for data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T23:04:25+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4450"
+  },
+  {
+    "id": "state-ocd-bill/911f8842-a526-4e82-b4ea-8525ad9933be",
+    "level": "state",
+    "state": "Montana",
+    "title": "Restrict government assistance to certain federal electronic data activities and data centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-14T21:17:55+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0111?open_tab=sum"
+  },
+  {
+    "id": "state-ocd-bill/7212c34d-b606-412e-b02b-ef09c14626b7",
+    "level": "state",
+    "state": "Montana",
+    "title": "Revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T23:04:46+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4452"
+  },
+  {
+    "id": "state-ocd-bill/994a4d38-45bd-4da4-9ace-aeb1f25ae345",
+    "level": "state",
+    "state": "Texas",
+    "title": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-14",
+    "sourceUrl": "ftp://ftp.legis.state.tx.us/bills/90R/billhistory/house_bills/HB01400_HB01499/HB 1489.xml"
+  },
+  {
+    "id": "state-ocd-bill/4ef99d57-b9c8-41c2-a782-88e73f936085",
+    "level": "state",
+    "state": "Wyoming",
+    "title": "Data center excise tax exemption repeal.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-14T21:50:05+00:00",
+    "sourceUrl": "https://wyoleg.gov/Legislation/2027/HB0032"
+  },
+  {
+    "id": "state-ocd-bill/dfe6dfaa-f12a-45c7-ad98-557836b83c98",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T14:00:24+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4203"
+  },
+  {
+    "id": "state-ocd-bill/a5466df9-6307-4c66-b1fd-b9cb815c905d",
+    "level": "state",
+    "state": "Montana",
+    "title": "Constitutional amendment on data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T14:00:12+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4202"
+  },
+  {
+    "id": "state-ocd-bill/ccb3d723-b7c7-48e5-a031-98cc7fe6a83f",
+    "level": "state",
+    "state": "Montana",
+    "title": "Generally revise data center laws",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-14T14:01:38+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4204"
   }
 ]
