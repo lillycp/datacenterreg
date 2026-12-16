@@ -4328,5 +4328,35 @@
     "status": "Bill",
     "date": "2026-12-10",
     "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3282&session=127&summary=B"
+  },
+  {
+    "id": "federal-119-s-5962",
+    "level": "federal",
+    "state": "Federal",
+    "title": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+    "body": "U.S. Senate",
+    "status": "Read twice and referred to the Committee on Finance.",
+    "date": "2026-12-15",
+    "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/5962"
+  },
+  {
+    "id": "state-ocd-bill/cfe45afd-6a7d-44a4-886e-d1c870aaed7c",
+    "level": "state",
+    "state": "Tennessee",
+    "title": "Local Government, General - As introduced, prohibits the construction of a new data center until the plans for the data center have been submitted to and approved by the affected local governmental entities; authorizes persons affected by the location of a data center to request the affected local governmental entity to hold a public hearing on any proposed new construction prior to its approval. - Amends TCA Title 7, Chapter 70 and Title 68, Chapter 211.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-16",
+    "sourceUrl": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0024&ga=115"
+  },
+  {
+    "id": "state-ocd-bill/8ac3403a-e0dd-4593-b3e9-f122d1e4c56f",
+    "level": "state",
+    "state": "New Hampshire",
+    "title": "extending the carbon sequestration program study commission and expanding its duties to include data center demand for forest carbon credits.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1431&inflect=2"
   }
 ]
