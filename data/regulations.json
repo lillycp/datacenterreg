@@ -4023,7 +4023,7 @@
     "id": "federal-119-s-5889",
     "level": "federal",
     "state": "Federal",
-    "title": "A bill to impose a moratorium on the construction or upgrading of artificial intelligence data centers for 1 year.",
+    "title": "Moratorium on AI Data Centers Act",
     "body": "U.S. Senate",
     "status": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
     "date": "2026-12-09",
@@ -4238,5 +4238,95 @@
     "status": "Bill",
     "date": "2026-12-14T14:01:38+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4204"
+  },
+  {
+    "id": "state-ocd-bill/bd41196b-5c10-4e1b-80aa-9ce2f0c9296e",
+    "level": "state",
+    "state": "Arkansas",
+    "title": "TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR DATA CENTERS; AND TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-15T19:39:43+00:00",
+    "sourceUrl": "https://www.arkleg.state.ar.us/Bills/Detail?id=SB13&ddBienniumSession=2027%2F2027R"
+  },
+  {
+    "id": "state-ocd-bill/d61c10bc-faa3-420d-bb9c-909c01d76456",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Accountability and Development Act",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-15",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=61&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/fede255c-9cc2-4809-ada3-0f8cac565d26",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Community Protection Act",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3252&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/34821d28-d54c-4dd8-ae53-66020262c145",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Development",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3253&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/03902d1a-f074-416c-88ec-aa16d2294570",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Centers",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-15",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=110&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/a0889e30-c793-41f4-b20a-2cb516703421",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Moratorium",
+    "body": "House",
+    "status": "Joint resolution",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3316&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/82e5486a-9797-417a-9c9e-dbaf8b826d9d",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Accountability, Ratepayer Protection, and Environmental Preservation",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3255&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/ffe93da4-cfc0-44c3-a9df-1c088b30c7fa",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Responsible Data Center Development Act",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3254&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/4ac24ae4-cdd2-4522-9db5-03930ed33266",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Utility Costs",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-10",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3282&session=127&summary=B"
   }
 ]
