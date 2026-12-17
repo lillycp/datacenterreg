@@ -546,7 +546,7 @@
     "title": "Create the Data Center Study Commission",
     "body": "House",
     "status": "Bill",
-    "date": "2026-06-10T04:00:00+00:00",
+    "date": "2026-12-16T05:00:00+00:00",
     "sourceUrl": "https://www.legislature.ohio.gov/legislation/136/hb646"
   },
   {
@@ -3953,7 +3953,7 @@
     "id": "state-ocd-bill/4d0acb44-f985-4333-90cc-b942f4b01555",
     "level": "state",
     "state": "Montana",
-    "title": "Revise data center laws",
+    "title": "Legislative referendum on data centers",
     "body": "Montana Legislature",
     "status": "Bill",
     "date": "2026-12-05T12:23:48+00:00",
@@ -4358,5 +4358,25 @@
     "status": "Bill",
     "date": "2026-12-10",
     "sourceUrl": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1431&inflect=2"
+  },
+  {
+    "id": "state-ocd-bill/3d0c082b-da5e-4878-8024-3d39a7f30304",
+    "level": "state",
+    "state": "Indiana",
+    "title": "Decommissioning data centers.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2027-01-19",
+    "sourceUrl": "https://iga.in.gov/legislative/2027/bills/senate/20"
+  },
+  {
+    "id": "state-ocd-bill/939eb0d3-0cb8-4375-96f3-b6add6d2d465",
+    "level": "state",
+    "state": "Montana",
+    "title": "Regulate future data centers",
+    "body": "Montana Legislature",
+    "status": "Bill",
+    "date": "2026-12-16T02:04:55+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4572"
   }
 ]
