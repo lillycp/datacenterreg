@@ -1176,7 +1176,7 @@
     "title": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.*",
     "body": "Assembly",
     "status": "Bill",
-    "date": "2026-11-16T05:00:00+00:00",
+    "date": "2026-12-17T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/A2774"
   },
   {
@@ -1216,7 +1216,7 @@
     "title": "Requires large-scale data centers to submit water supply emergency contingency plan to DEP and municipalities.*",
     "body": "Assembly",
     "status": "Bill",
-    "date": "2026-12-03T05:00:00+00:00",
+    "date": "2026-12-17T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5396"
   },
   {
@@ -1776,7 +1776,7 @@
     "title": "Establishes certain notice requirements and prohibits agreements intended to conceal certain information concerning development of large-scale data centers under MLUL.*",
     "body": "Senate",
     "status": "Bill",
-    "date": "2026-11-16T05:00:00+00:00",
+    "date": "2026-12-17T05:00:00+00:00",
     "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S4304"
   },
   {
@@ -2886,7 +2886,7 @@
     "title": "Revise laws related to data center transparency",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-14T23:47:09+00:00",
+    "date": "2026-12-17T17:29:18+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC1181"
   },
   {
@@ -4333,7 +4333,7 @@
     "id": "federal-119-s-5962",
     "level": "federal",
     "state": "Federal",
-    "title": "A bill to amend the Internal Revenue Code of 1986 to establish an excise tax on energy usage by artificial intelligence data centers.",
+    "title": "Tax AI Data Centers Act",
     "body": "U.S. Senate",
     "status": "Read twice and referred to the Committee on Finance.",
     "date": "2026-12-15",
@@ -4378,5 +4378,75 @@
     "status": "Bill",
     "date": "2026-12-16T02:04:55+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC4572"
+  },
+  {
+    "id": "federal-119-s-6032",
+    "level": "federal",
+    "state": "Federal",
+    "title": "A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
+    "body": "U.S. Senate",
+    "status": "Read twice and referred to the Committee on Energy and Natural Resources.",
+    "date": "2026-12-17",
+    "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6032"
+  },
+  {
+    "id": "state-ocd-bill/ad40c8c5-fe81-4353-ab61-ebaa77c61603",
+    "level": "state",
+    "state": "New Jersey",
+    "title": "Establishes Data Center Women's Workforce Training Fund to increase participation of women in certain trades related to large data center projects.",
+    "body": "Assembly",
+    "status": "Bill",
+    "date": "",
+    "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/A5997"
+  },
+  {
+    "id": "state-ocd-bill/79f62266-8e20-4359-bbe6-a01b962ec02f",
+    "level": "state",
+    "state": "New Jersey",
+    "title": "Urges Congress to investigate regulation of regional transmission organizations and data centers.",
+    "body": "Senate",
+    "status": "Resolution",
+    "date": "",
+    "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/SR118"
+  },
+  {
+    "id": "state-ocd-bill/3092f7c1-a604-4cc0-bb13-1a40acad47af",
+    "level": "state",
+    "state": "New Jersey",
+    "title": "Requires data centers to submit construction phase water usage plan to DEP.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "",
+    "sourceUrl": "https://www.njleg.state.nj.us/bill-search/2026/S5107"
+  },
+  {
+    "id": "state-ocd-bill/f52e5e99-6301-4b12-94b4-079efc9c3a98",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Moratorium on data centers",
+    "body": "House",
+    "status": "Joint resolution",
+    "date": "2026-12-17",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3688&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/cdbc4da8-ac8b-4a1f-92f1-97f63f5c6ef0",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Accountability Act",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-17",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3693&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/1d8f449b-3b82-4d68-92f1-de986410b2f4",
+    "level": "state",
+    "state": "South Carolina",
+    "title": "Data Center Regulation",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-17",
+    "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3742&session=127&summary=B"
   }
 ]
