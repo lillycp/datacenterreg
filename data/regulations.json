@@ -4357,7 +4357,7 @@
     "body": "Senate",
     "status": "Bill",
     "date": "2026-12-10",
-    "sourceUrl": "https://gc.nh.gov/bill_Status/billinfo.aspx?id=1431&inflect=2"
+    "sourceUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1411&sy=2027&sortoption=&txtsessionyear=2027"
   },
   {
     "id": "state-ocd-bill/3d0c082b-da5e-4878-8024-3d39a7f30304",
@@ -4448,5 +4448,25 @@
     "status": "Bill",
     "date": "2026-12-17",
     "sourceUrl": "https://www.scstatehouse.gov/billsearch.php?billnumbers=3742&session=127&summary=B"
+  },
+  {
+    "id": "state-ocd-bill/9dcae46c-cef0-4bf3-b28b-3682cf5b30ac",
+    "level": "state",
+    "state": "California",
+    "title": "Data centers.",
+    "body": "Assembly",
+    "status": "Bill",
+    "date": "2026-12-18",
+    "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB237"
+  },
+  {
+    "id": "state-ocd-bill/e49511ea-78aa-448e-98ec-8fd2e9df52d4",
+    "level": "state",
+    "state": "Washington",
+    "title": "Concerning a data center per kilowatt hour fee to improve household energy efficiency and affordability.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-18",
+    "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=5135&Year=2027&Initiative=false"
   }
 ]
