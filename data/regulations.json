@@ -387,7 +387,7 @@
     "body": "Senate",
     "status": "Bill",
     "date": "2026-04-17T04:00:00+00:00",
-    "sourceUrl": "https://alaleg.gov/legislation?session=current"
+    "sourceUrl": "https://alaleg.gov/legislation/SB270-2026RS"
   },
   {
     "id": "state-ocd-bill/3778a2d2-26ad-4405-acc4-1e40adc10605",
@@ -1876,7 +1876,7 @@
     "title": "Establish large-scale data center prohibition act",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-11-20T17:47:29+00:00",
+    "date": "2026-12-22T17:44:39+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0020"
   },
   {
@@ -4468,5 +4468,15 @@
     "status": "Bill",
     "date": "2026-12-18",
     "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=5135&Year=2027&Initiative=false"
+  },
+  {
+    "id": "state-ocd-bill/1a870702-33f6-47da-b3d3-103bb9773e29",
+    "level": "state",
+    "state": "New Hampshire",
+    "title": "relative to the development of data centers and the prohibition of non-disclosure agreements in their proposed development.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-21",
+    "sourceUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0091&sy=2027&sortoption=&txtsessionyear=2027"
   }
 ]
