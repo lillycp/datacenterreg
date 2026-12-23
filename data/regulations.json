@@ -1876,17 +1876,17 @@
     "title": "Establish large-scale data center prohibition act",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-22T17:44:39+00:00",
+    "date": "2026-12-22T18:10:29+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0020"
   },
   {
     "id": "state-ocd-bill/a34566a8-23e0-4de4-b20d-871d0a47abd4",
     "level": "state",
     "state": "Montana",
-    "title": "Generally revise data center laws",
+    "title": "Legislative referendum on large-scale data center development",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-09-08T17:03:09+00:00",
+    "date": "2026-12-23T06:09:03+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0031"
   },
   {
@@ -1896,7 +1896,7 @@
     "title": "Prohibit data centers in areas that use tax increment financing",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-21T14:11:38+00:00",
+    "date": "2026-12-22T20:43:37+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0235"
   },
   {
@@ -1906,7 +1906,7 @@
     "title": "Generally revise large-scale data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-09-08T16:52:43+00:00",
+    "date": "2026-12-22T22:27:07+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0022"
   },
   {
@@ -4456,7 +4456,7 @@
     "title": "Data centers.",
     "body": "Assembly",
     "status": "Bill",
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "sourceUrl": "http://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202720280AB237"
   },
   {
@@ -4478,5 +4478,25 @@
     "status": "Bill",
     "date": "2026-12-21",
     "sourceUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=0091&sy=2027&sortoption=&txtsessionyear=2027"
+  },
+  {
+    "id": "state-ocd-bill/a7cbe9e8-e0f9-40bb-bbb7-1b2422502bf4",
+    "level": "state",
+    "state": "Indiana",
+    "title": "Data center development.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2027-01-19",
+    "sourceUrl": "https://iga.in.gov/legislative/2027/bills/senate/67"
+  },
+  {
+    "id": "state-ocd-bill/a52214ba-2600-40ad-a848-040c7b6a8685",
+    "level": "state",
+    "state": "Illinois",
+    "title": "DATA CENTERS",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-22",
+    "sourceUrl": "https://ilga.gov/Legislation/BillStatus?DocNum=5849&GAID=18&DocTypeID=HB&LegId=169400&SessionID=114"
   }
 ]
