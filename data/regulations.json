@@ -1876,7 +1876,7 @@
     "title": "Establish large-scale data center prohibition act",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-22T18:10:29+00:00",
+    "date": "2026-12-23T16:05:29+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0020"
   },
   {
@@ -1886,7 +1886,7 @@
     "title": "Legislative referendum on large-scale data center development",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-23T06:09:03+00:00",
+    "date": "2026-12-24T15:29:36+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0031"
   },
   {
@@ -1906,7 +1906,7 @@
     "title": "Generally revise large-scale data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-22T22:27:07+00:00",
+    "date": "2026-12-23T17:45:26+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0022"
   },
   {
@@ -4498,5 +4498,15 @@
     "status": "Bill",
     "date": "2026-12-22",
     "sourceUrl": "https://ilga.gov/Legislation/BillStatus?DocNum=5849&GAID=18&DocTypeID=HB&LegId=169400&SessionID=114"
+  },
+  {
+    "id": "state-ocd-bill/58660bdb-aa70-4cce-9fae-1b5616ab0b2c",
+    "level": "state",
+    "state": "Washington",
+    "title": "Concerning a data center per kilowatt hour fee to improve household energy efficiency and affordability.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2026-12-23",
+    "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=1138&Year=2027&Initiative=false"
   }
 ]
