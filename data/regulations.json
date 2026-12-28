@@ -4508,5 +4508,15 @@
     "status": "Bill",
     "date": "2026-12-23",
     "sourceUrl": "https://app.leg.wa.gov/billsummary/?BillNumber=1138&Year=2027&Initiative=false"
+  },
+  {
+    "id": "state-ocd-bill/51befab8-e6b8-45a9-be28-b1079a46f430",
+    "level": "state",
+    "state": "Nevada",
+    "title": "Revises provisions relating to data centers.",
+    "body": "Nevada Legislature",
+    "status": "Proposed bill",
+    "date": "2026-07-31",
+    "sourceUrl": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
   }
 ]
