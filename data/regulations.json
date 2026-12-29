@@ -1876,7 +1876,7 @@
     "title": "Establish large-scale data center prohibition act",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-23T16:05:29+00:00",
+    "date": "2026-12-29T16:11:10+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0020"
   },
   {
@@ -1886,7 +1886,7 @@
     "title": "Legislative referendum on large-scale data center development",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-24T15:29:36+00:00",
+    "date": "2026-12-29T16:51:26+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0031"
   },
   {
@@ -1896,7 +1896,7 @@
     "title": "Prohibit data centers in areas that use tax increment financing",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-26T19:32:44+00:00",
+    "date": "2026-12-29T17:06:40+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0235"
   },
   {
@@ -1906,7 +1906,7 @@
     "title": "Generally revise large-scale data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-23T17:45:26+00:00",
+    "date": "2026-12-29T16:34:33+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0022"
   },
   {
@@ -2966,7 +2966,7 @@
     "title": "Repeal data center property tax classification",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-26T22:35:23+00:00",
+    "date": "2026-12-28T19:49:29+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC1426"
   },
   {
@@ -4518,5 +4518,15 @@
     "status": "Proposed bill",
     "date": "2026-07-31",
     "sourceUrl": "https://www.leg.state.nv.us/App/NELIS/REL/84th2027/Bdrs/List"
+  },
+  {
+    "id": "state-ocd-bill/b4f3252a-2b49-44a7-bf48-c769792b3183",
+    "level": "state",
+    "state": "New Hampshire",
+    "title": "relative to municipal data center zoning.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-28",
+    "sourceUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1220&sy=2027&sortoption=&txtsessionyear=2027"
   }
 ]
