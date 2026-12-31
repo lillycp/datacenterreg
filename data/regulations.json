@@ -1876,7 +1876,7 @@
     "title": "Establish large-scale data center prohibition act",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-29T16:11:10+00:00",
+    "date": "2026-12-29T21:48:28+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0020"
   },
   {
@@ -1896,7 +1896,7 @@
     "title": "Prohibit data centers in areas that use tax increment financing",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-29T17:06:40+00:00",
+    "date": "2026-12-29T21:19:01+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0235"
   },
   {
@@ -1906,7 +1906,7 @@
     "title": "Generally revise large-scale data center laws",
     "body": "Montana Legislature",
     "status": "Bill",
-    "date": "2026-12-29T16:34:33+00:00",
+    "date": "2026-12-29T20:38:10+00:00",
     "sourceUrl": "https://bills.legmt.gov/#/lc/bill/3/LC0022"
   },
   {
@@ -4528,5 +4528,65 @@
     "status": "Bill",
     "date": "2026-12-28",
     "sourceUrl": "https://gc.nh.gov/bill_status/legacy/bs2016/bill_status.aspx?lsr=1220&sy=2027&sortoption=&txtsessionyear=2027"
+  },
+  {
+    "id": "state-ocd-bill/8ba5baab-a8ee-456d-8350-d45a70121f00",
+    "level": "state",
+    "state": "Montana",
+    "title": "Legislative referendum on large-scale data center development",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-29T23:57:16+00:00",
+    "sourceUrl": "https://bills.legmt.gov/#/laws/bill/3/LC0031?open_tab=sum"
+  },
+  {
+    "id": "state-ocd-bill/1a7bfce4-5ddc-4646-a528-ff49bbbc2347",
+    "level": "state",
+    "state": "Indiana",
+    "title": "Repeal of sales tax incentives for data centers.",
+    "body": "House",
+    "status": "Bill",
+    "date": "2027-01-11",
+    "sourceUrl": "https://iga.in.gov/legislative/2027/bills/house/1098"
+  },
+  {
+    "id": "state-ocd-bill/16c73643-460b-47b0-bfcf-bd45b7b87734",
+    "level": "state",
+    "state": "Virginia",
+    "title": "Department of Environmental Quality; data centers use of evaporative cooling systems prohibited.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-29",
+    "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB892"
+  },
+  {
+    "id": "state-ocd-bill/48e73aa7-d92f-4f30-8690-f28d63cc3c16",
+    "level": "state",
+    "state": "Virginia",
+    "title": "Siting of data centers; local referendum required.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-29",
+    "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB890"
+  },
+  {
+    "id": "state-ocd-bill/8d864370-cbc7-4b99-8932-987750e42e79",
+    "level": "state",
+    "state": "Virginia",
+    "title": "Electric utilities; cost recovery; electric transmission and distribution infrastructure serving data centers.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-29",
+    "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB891"
+  },
+  {
+    "id": "state-ocd-bill/7533e455-fe79-4bb3-b050-2638078cfb28",
+    "level": "state",
+    "state": "Virginia",
+    "title": "Retail sales and use tax; data center exemption expiration.",
+    "body": "Senate",
+    "status": "Bill",
+    "date": "2026-12-29",
+    "sourceUrl": "https://lis.virginia.gov/bill-details/20271/SB893"
   }
 ]
